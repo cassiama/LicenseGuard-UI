@@ -1,0 +1,23 @@
+# Node.js-related files & folders
+node_modules/
+.pnpm-store/
+tests/
+test-results/
+playwright-report/
+
+# Git-related files & folders
+.git/
+.github/
+.gitignore
+README.md
+
+# VSCode-related folders
+.devcontainer/
+.vscode/
+*.code-workspace
+
+# Sensitive files (don't be dumb!)
+.env
+
+# Misc.
+.ruff_cache/
